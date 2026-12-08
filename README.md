@@ -107,3 +107,17 @@ http://127.0.0.1:8000/
 ## Project Status
 
 Completed – Basic Student CRUD functionality implemented.
+
+## Project Screenshots
+
+### 1. Student Dashboard
+![Student Dashboard](screenshots/dashboard.png)
+
+### 2. Add Student
+![Add Student](screenshots/add_student.png)
+
+### 3. Edit Student
+![Edit Student](screenshots/edit_student.png)
+
+### 4. Student Records
+![Student Records](screenshots/student_records.png)
