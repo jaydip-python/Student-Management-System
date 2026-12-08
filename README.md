@@ -114,10 +114,10 @@ Completed – Basic Student CRUD functionality implemented.
 ![Student Dashboard](screenshots/dashboard.png)
 
 ### 2. Add Student
-![Add Student](screenshots/add_student.png)
+![Add Student](screenshots/add-student.png)
 
 ### 3. Edit Student
-![Edit Student](screenshots/edit_student.png)
+![Edit Student](screenshots/edit-student.png)
 
 ### 4. Student Records
-![Student Records](screenshots/student_records.png)
+![Student Records](screenshots/student-records.png)
