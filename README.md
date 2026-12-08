@@ -111,7 +111,7 @@ Completed – Basic Student CRUD functionality implemented.
 ## Project Screenshots
 
 ### 1. Student Dashboard
-![Student Dashboard](screenshots/dashboard.png)
+![Student Dashboard](screenshots/dashbord.png)
 
 ### 2. Add Student
 ![Add Student](screenshots/add-student.png)
@@ -120,4 +120,4 @@ Completed – Basic Student CRUD functionality implemented.
 ![Edit Student](screenshots/edit-student.png)
 
 ### 4. Student Records
-![Student Records](screenshots/student-records.png)
+![Student Records](screenshots/student-record.png)
